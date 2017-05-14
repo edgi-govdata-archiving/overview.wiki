@@ -6,7 +6,8 @@ You know that @dcwalk has given up when they start a wiki... this will be a plac
 - [Human-Centred Design for Social Change (**Video**)](https://www.fabriders.net/human-centred-design/)
 - [Data Tactics for a Post-Fact World (**Video**)](http://www.fabriders.net/hangout-data-tactics/)
 - [Network-centric Resources (**Mailing List**)](https://www.fabriders.net/network-centric/) 
-- [Open Decision Framework](https://opensource.com/open-organization/resources/open-decision-framework)
+- [Open Decision Framework](https://github.com/red-hat-people-team/open-decision-framework), [additional details](https://opensource.com/open-organization/resources/open-decision-framework) and [slides](https://docs.google.com/presentation/d/1vDaFwv3LJLeRv-EY-zL0ZCCa_MswcSn3t8xsIDmm3vg/edit#slide=id.p4)
+- ["Negotiating for Open / Made to Share" at CC global summit](https://paper.dropbox.com/doc/Negotiating-for-Open-Made-to-Share-Ngo9HqFe9YWRvoI8QQuKY)
 
 ### Writing Documentation
 - [Content as Code](https://iilab.github.io/contentascode/)
