@@ -10,12 +10,11 @@ You know that @dcwalk has given up when they start a wiki... this will be a plac
 - [Open Decision Framework](https://github.com/red-hat-people-team/open-decision-framework), [additional details](https://opensource.com/open-organization/resources/open-decision-framework) and [slides](https://docs.google.com/presentation/d/1vDaFwv3LJLeRv-EY-zL0ZCCa_MswcSn3t8xsIDmm3vg/edit#slide=id.p4)
 - ["Negotiating for Open / Made to Share" at CC global summit](https://paper.dropbox.com/doc/Negotiating-for-Open-Made-to-Share-Ngo9HqFe9YWRvoI8QQuKY)
 
-### Writing Documentation
+### Calls and Meetings
 
 - [Community Calls](https://opensource.com/open-organization/16/1/community-calls-will-increase-participation-your-open-organization) - tips on how to host a community call
 - ["How to save the Daily Standup" for Agile](http://www.cio.com/article/2375989/agile-development/how-to-save-the-daily-standup-meeting.html)
 - ["Daily Standup Meetings" for Scrum](https://gpsistakis.wordpress.com/2015/02/21/daily-standup-meetings/)
-
 
 ### Writing Documentation
 
